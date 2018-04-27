@@ -1,3 +1,14 @@
+# 2018-04-27
+
+## Gjort idag
+Fixat mappar och börjat lära mig mer hur Stasis fungerar och gjort lite grunder.
+
+## Vad som var svårt
+Allt, svårt att komma igång. Svårt att veta vad man ska börja med. Hur många css filer jag ska ha m.m. Det var även svårt med att få stasis funka. 
+
+## Nästa gång
+Fortsätta göra första sidan. Ska försöka göra layouten och göra bilderna senare. 
+
 # 2018-04-20
 
 ## Gjort idag
