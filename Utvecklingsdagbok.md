@@ -1,3 +1,15 @@
+# 2018-05-04
+
+## Gjort idag
+Nästan fixat hela strukturen på första sidan.
+
+## Vad som var svårt
+Få texten i vertikalt i mitten. 
+
+## Nästa gång
+Göra klart strukturen på första sidan och fotoshoppa och göra ett spritecheet. 
+
+
 # 2018-04-27
 
 ## Gjort idag
