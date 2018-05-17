@@ -1,3 +1,15 @@
+# 2018-05-017
+
+## Gjort idag
+3 sidor för mobil, och en för desktop. Alla har några små problem.
+Photoshopat alla bilder utan två
+
+## Vad som var svårt
+Photoshop var svårt innan jag fick flytt på det. Lämnade det svåra tills imorgon på lektionen.
+
+## Nästa gång
+Fixa meny och sista två bilder och fixa små buggar.
+
 # 2018-05-04
 
 ## Gjort idag
