@@ -1,6 +1,15 @@
 # 2018-05-017
 
 ## Gjort idag
+Meny för mobil. Fixade lite små problem, men inte alla.
+
+## Vad som var svårt
+Göra menyn, få java scripten att funka och att få close och meny iconerna att göra som jag vill
+## Nästa gång
+Spritesheet och göra de 2 sista bilderna
+# 2018-05-017
+
+## Gjort idag
 3 sidor för mobil, och en för desktop. Alla har några små problem.
 Photoshopat alla bilder utan två
 
