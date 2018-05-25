@@ -1,3 +1,13 @@
+# 2018-05-025
+
+## Gjort idag
+Gjort klart den, detta innebär bild spel, photoshop(igen), spritesheet, en till sida thanks, lite små problem, alla desktop varianter.
+
+## Vad som var svårt
+Göra bildspel och få den att funka, med andra ord java scripten idag igen. Photoshop tycker jag även är jobbig.
+## Nästa gång
+Om vi får en till möjlighet ska jag förbättra sidan med kanske mer unika layouts.
+
 # 2018-05-017
 
 ## Gjort idag
